@@ -1,0 +1,22 @@
+{
+  "name": "storybook-pnpm-repro",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test:storybook": "vitest run --project=storybook"
+  },
+  "devDependencies": {
+    "@storybook/addon-vitest": "^10.1.5",
+    "@storybook/builder-vite": "^10.2.1",
+    "@storybook/vue3": "^10.2.1",
+    "@storybook/vue3-vite": "^10.2.4",
+    "@vitejs/plugin-vue": "^5.0.0",
+    "@vitest/browser": "^3.2.4",
+    "playwright": "^1.49.0",
+    "storybook": "^10.2.1",
+    "vite": "^6.0.0",
+    "vitest": "^3.2.4",
+    "vue": "^3.5.0"
+  }
+}
